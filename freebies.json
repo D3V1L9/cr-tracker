@@ -1,0 +1,26 @@
+[
+  {
+    "id": "barbarian-kingmas",
+    "pt": "Banner Barbarian KingMas",
+    "en": "Barbarian KingMas Banner",
+    "image": "https://royaleapi-assets-a.royaleapi.com/rewards/banner_barbariankingmas.png",
+    "url": "https://store.supercell.com/clashroyale",
+    "expiresAt": "2026-12-25T00:00:00Z"
+  },
+  {
+    "id": "lucky-chest-1-2026-12-17",
+    "pt": "Baú da sorte de 1 estrela",
+    "en": "1-Star Lucky Chest",
+    "image": "https://royaleapi-assets-a.royaleapi.com/rewards/chest_lc-1s-1x.png",
+    "url": "https://link.clashroyale.com/en/?action=voucher&code=a698a593-6559-4693-a7fa-563727e01f51",
+    "expiresAt": "2027-01-16T00:00:00Z"
+  },
+  {
+    "id": "snitch-rat",
+    "pt": "Emote Snitch Rat",
+    "en": "Snitch Rat Emote",
+    "image": "https://royaleapi-assets-a.royaleapi.com/rewards/emote_goblin-snitchrat.png",
+    "url": "https://royale-snitches.supercell.com/",
+    "expiresAt": "2027-01-31T00:00:00Z"
+  }
+]
